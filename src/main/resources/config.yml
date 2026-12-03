@@ -1,0 +1,11 @@
+# Chance (in %) that the sound plays on a player kill. 30 = 30%
+chance-percent: 30.0
+
+# Only trigger when a PLAYER kills a PLAYER (PvP). 
+# false = also triggers on any player death (fall damage, lava, mobs...)
+require-player-killer: true
+
+sound:
+  key: "minecraft:entity.wither.spawn"
+  volume: 1.0
+  pitch: 1.0

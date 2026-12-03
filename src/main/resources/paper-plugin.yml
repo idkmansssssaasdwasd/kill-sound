@@ -1,0 +1,5 @@
+name: KillSound
+version: '${version}'
+main: me.server.killsound.KillSoundPlugin
+api-version: '26.3'
+description: Randomly plays a global Wither spawn sound when a player kills a player.
